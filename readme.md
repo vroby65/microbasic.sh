@@ -48,7 +48,7 @@ done
 PRINT ""
 ```
 
-Run it in a real terminal (not Geany internal console) to see colors.
+Run it in a real terminal to see colors.
 
 ## License
 
