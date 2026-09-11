@@ -16,6 +16,7 @@ paper()  { PAPERC="$1"; }
 hide()   { echo -ne "\e[?25l"; }
 show()   { echo -ne "\e[?25h"; }
 
+
 # case-insensitive commands
 command_not_found_handle() {
   cmd=$(echo "$1" | tr '[:upper:]' '[:lower:]')
